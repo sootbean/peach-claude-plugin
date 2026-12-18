@@ -1,0 +1,17 @@
+{
+  "name": "peach",
+  "owner": {
+    "name": "Peach",
+    "email": "support@tamagui.dev"
+  },
+  "plugins": [
+    {
+      "name": "peach",
+      "source": "./",
+      "description": "Open, inspect and drive iOS and Android apps in the Peach simulator."
+    }
+  ],
+  "metadata": {
+    "description": "The Peach simulator plugin for Claude"
+  }
+}

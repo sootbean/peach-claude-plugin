@@ -1,0 +1,33 @@
+{
+  "name": "peach",
+  "displayName": "Peach",
+  "version": "1.0.0",
+  "description": "Open, inspect and drive iOS and Android apps in the Peach simulator.",
+  "author": {
+    "name": "Peach",
+    "email": "support@tamagui.dev",
+    "url": "https://www.peachsim.com"
+  },
+  "homepage": "https://www.peachsim.com/docs/peach/cli/mcp",
+  "repository": "https://github.com/sootbean/peach-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "android",
+    "simulator",
+    "react-native",
+    "swift",
+    "testing"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://www.peachsim.com/docs/peach/cli/mcp",
+  "supportUrl": "https://www.peachsim.com/support",
+  "privacyPolicyUrl": "https://www.peachsim.com/legal/privacy",
+  "termsOfServiceUrl": "https://www.peachsim.com/legal/terms",
+  "network": {
+    "hosts": [
+      "peachsim.com",
+      "*.peachsim.com"
+    ]
+  }
+}

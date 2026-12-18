@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peach": {
+      "command": "peach",
+      "args": ["mcp"]
+    }
+  }
+}
