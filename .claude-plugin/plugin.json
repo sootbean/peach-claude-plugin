@@ -19,15 +19,9 @@
     "swift",
     "testing"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.peachsim.com/docs/peach/cli/mcp",
   "supportUrl": "https://www.peachsim.com/support",
   "privacyPolicyUrl": "https://www.peachsim.com/legal/privacy",
-  "termsOfServiceUrl": "https://www.peachsim.com/legal/terms",
-  "network": {
-    "hosts": [
-      "peachsim.com",
-      "*.peachsim.com"
-    ]
-  }
+  "termsOfServiceUrl": "https://www.peachsim.com/legal/terms"
 }

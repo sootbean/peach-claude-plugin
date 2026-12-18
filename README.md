@@ -4,13 +4,7 @@ Peach is an iOS and Android simulator for React Native, Swift and Android apps. 
 
 ## Install Peach first
 
-The plugin runs the `peach` CLI that is already installed on your machine. It does not download or install anything itself. Install the CLI on macOS or Linux with:
-
-```bash
-curl -fsSL https://www.peachsim.com/install.sh | sh
-```
-
-[Read the installer](https://www.peachsim.com/install.sh) before you run it. The installer puts `peach` in `~/.local/bin` and adds that folder to your `PATH`. Restart Claude after installing so it picks up the new `PATH`. Run `peach doctor` to check the install.
+The plugin runs the `peach` CLI that is already installed on your machine. It does not download or install anything itself. Install the CLI on macOS or Linux by following [the Peach install guide](https://www.peachsim.com/docs/peach/install). The installer puts `peach` in `~/.local/bin` and adds that folder to your `PATH`. Run `peach doctor` to check the install.
 
 In Claude Code, add the plugin with:
 
@@ -20,7 +14,7 @@ In Claude Code, add the plugin with:
 
 ## What the plugin does
 
-The plugin starts one local MCP server with `peach mcp`. The server runs on your computer over stdio. Each Peach CLI command is a tool with the same name and help text, and a tool call runs that command with the arguments Claude passes. For example, the `do` tool with `["tap-text", "Sign in"]` runs `peach do tap-text "Sign in"`. A command that writes a PNG, such as `screenshot`, also returns the image to Claude.
+The plugin starts one local MCP server: `scripts/peach-mcp.sh` runs `peach mcp` from your `PATH`, or from `~/.local/bin` when your `PATH` does not include it. The server runs on your computer over stdio. Each Peach CLI command is a tool with the same name and help text, and a tool call runs that command with the arguments Claude passes. For example, the `do` tool with `["tap-text", "Sign in"]` runs `peach do tap-text "Sign in"`. A command that writes a PNG, such as `screenshot`, also returns the image to Claude.
 
 Typical use:
 
