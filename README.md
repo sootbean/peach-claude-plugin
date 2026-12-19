@@ -14,7 +14,7 @@ In Claude Code, add the plugin with:
 
 ## What the plugin does
 
-The plugin starts one local MCP server: `scripts/peach-mcp.sh` runs `peach mcp` from your `PATH`, or from `~/.local/bin` when your `PATH` does not include it. The server runs on your computer over stdio. Each Peach CLI command is a tool with the same name and help text, and a tool call runs that command with the arguments Claude passes. For example, the `do` tool with `["tap-text", "Sign in"]` runs `peach do tap-text "Sign in"`. A command that writes a PNG, such as `screenshot`, also returns the image to Claude.
+The plugin starts one local MCP server, `peach mcp`, from the Peach CLI on your `PATH`. The server runs on your computer over stdio. Each Peach CLI command is a tool with the same name and help text, and a tool call runs that command with the arguments Claude passes. For example, the `do` tool with `["tap-text", "Sign in"]` runs `peach do tap-text "Sign in"`. A command that writes a PNG, such as `screenshot`, also returns the image to Claude.
 
 Typical use:
 
